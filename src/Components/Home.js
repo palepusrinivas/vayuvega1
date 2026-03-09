@@ -4,7 +4,6 @@ import confidentPilot from '../assest/confident-pilot-smiling-front-big-plane.we
 import happyPilot from '../assest/happy-confident-caucasian-pilot-airplane-salon.webp'
 import femalePilot from '../assest/female-airliner-uniform-flying-airplane-with-cockpit-command-buttons-cabin-dashboard-pushing-engine-radar-switch-control-panel-board-fly-jet-with-traffic-navigation.webp'
 import studentImage from '../assest/student.avif'
-import student1Image from '../assest/student1.avif'
 import pplImage from '../assest/ppl.jpg'
 import cplImage from '../assest/cpl.jpg'
 import video1 from '../assest/veguvegavideo2.mp4'
